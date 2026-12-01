@@ -1,0 +1,6 @@
+{
+  "name": "VStar Agency",
+  "description": "Game simulasi manajemen agensi VTuber offline dengan interaksi penggemar, jadwal harian, gacha karakter, kolaborasi merek, kru, leaderboard, dan kontrol kecepatan 1x/2x/5x.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">VStar Agency</string>
+    <string name="notif_channel_agency_name">Notifikasi Agensi &amp; Jadwal</string>
+    <string name="notif_channel_agency_desc">Pengingat jadwal talent, event musiman, dan aktivitas kru VStar Agency</string>
+</resources>
